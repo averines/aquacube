@@ -32,6 +32,9 @@ canvas.choosing{cursor:crosshair}
 #modes,#utilities,#tools,#follow,#panel{pointer-events:auto}
 header{position:absolute;inset:var(--top) var(--pad) auto;display:flex;align-items:center;gap:var(--gap)}
 .brand{display:flex;gap:9px;align-items:center;font-size:21px;letter-spacing:-.045em;font-weight:600;filter:drop-shadow(0 1px 5px #0007)}
+.brand-label{display:block;white-space:nowrap}
+.app-version{display:block;color:#a6a6aa;font-size:10px;font-weight:400;line-height:1.2;letter-spacing:.02em}
+#load .app-version{margin-top:4px}
 svg{display:block;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex:none}
 .logo{width:37px;height:34px;stroke-width:2.25}
 button,input{appearance:none;cursor:pointer;margin:0;padding:0;border:0;font:inherit;color:inherit;background:transparent;-webkit-tap-highlight-color:transparent}
@@ -179,15 +182,18 @@ kbd{font-weight:500;font-size:13px;text-align:right;font-family:inherit}
 </head>
 <body>
 <canvas id="ocean" role="img" aria-label="Интерактивный аквариум с живыми растениями, рыбами и креветками"></canvas>
-<div id="load"><div class="brand">Aquacube</div></div>
+<div id="load">
+  <div class="brand"><span class="brand-label">Aquacube<small class="app-version"></small></span></div>
+</div>
 <main id="hud">
   <header>
-    <div class="brand" aria-label="Aquacube">
+    <div class="brand">
       <svg class="logo" viewBox="0 0 52 42" aria-hidden="true">
         <path d="M3 21C16 3 34 8 45 32Q39 29 32 28C20 37 10 29 3 21Z"/>
         <path d="M3 21C15 26 26 25 37 15Q42 10 49 9L42 20L47 30M10 15C17 8 22 5 31 5L27 11"/>
         <circle cx="12" cy="19" r="1.45" fill="currentColor" stroke="none"/>
-      </svg>Aquacube
+      </svg>
+      <span class="brand-label">Aquacube<small class="app-version"></small></span>
     </div>
     <div id="modes">
       <div class="segments glass" role="group" aria-label="Освещение">
@@ -232,6 +238,12 @@ kbd{font-weight:500;font-size:13px;text-align:right;font-family:inherit}
     </nav>
   </div>
 </main>
+<script>
+  const appVersion = '1.1.1';
+  document.querySelectorAll('.app-version').forEach(label => {
+    label.textContent = `v${appVersion}`;
+  });
+</script>
 <!-- Sound recordings from Freesound, CC0 1.0, trimmed, filtered and encoded for Aquacube.
   https://freesound.org/people/kyles/sounds/413852/
   https://freesound.org/people/jzielke011/sounds/321894/
