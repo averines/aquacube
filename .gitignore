@@ -3,12 +3,13 @@
 !/.gitignore
 !/index.html
 
-# GitHub Pages workflow.
+# Publishing workflows.
 !/.github/
 /.github/*
 !/.github/workflows/
 /.github/workflows/*
 !/.github/workflows/pages.yml
+!/.github/workflows/itch.yml
 
 # GitHub Pages build. Allow new hashes when the bundle or assets change.
 !/dist/
