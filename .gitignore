@@ -1,0 +1,23 @@
+# Keep sources, development assets and local backups out of the public repo.
+/*
+!/.gitignore
+!/index.html
+
+# GitHub Pages workflow.
+!/.github/
+/.github/*
+!/.github/workflows/
+/.github/workflows/*
+!/.github/workflows/pages.yml
+
+# GitHub Pages build. Allow new hashes when the bundle or assets change.
+!/dist/
+/dist/*
+!/dist/web/
+/dist/web/*
+!/dist/web/index.html
+!/dist/web/main-*.js
+!/dist/web/assets/
+/dist/web/assets/*
+!/dist/web/assets/*-*.webp
+!/dist/web/assets/*-*.mp3
