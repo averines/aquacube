@@ -2,6 +2,8 @@
 /*
 !/.gitignore
 !/index.html
+!/LICENSE
+!/CHANGELOG.md
 
 # Publishing workflows.
 !/.github/
@@ -17,6 +19,8 @@
 !/dist/web/
 /dist/web/*
 !/dist/web/index.html
+!/dist/web/favicon.svg
+!/dist/web/ogimage.jpg
 !/dist/web/main-*.js
 !/dist/web/assets/
 /dist/web/assets/*
